@@ -16,7 +16,7 @@
 body {
     background: var(--paper);
     color: var(--ink);
-    font-family: "DM Sans", "Helvetica Neue", Arial, sans-serif;
+    font-family: myfont2;
     line-height: 1.2;
 }
 
@@ -799,6 +799,11 @@ nav a {
     height: 3px;
     background: var(--ink);
     transition: .3s;
+}
+
+@font-face {
+  font-family: 'myfont2'; 
+  src: url('./fonts/PlayfairDisplay-VariableFont_wght.ttf') format('truetype');
 }
 
 @media (max-width: 900px) {

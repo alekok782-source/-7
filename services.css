@@ -17,7 +17,7 @@
 body {
     background: var(--paper);
     color: var(--ink);
-    font-family: "DM Sans", "Helvetica Neue", Arial, sans-serif;
+    font-family: myfont; 
     line-height: 1.2;
 }
 
@@ -889,7 +889,7 @@ nav a.active {
 }
 
 
-/* BURGER MENU */
+
 
 #menu-toggle {
     display: none;
@@ -911,6 +911,11 @@ nav a.active {
     height: 3px;
     background: var(--ink);
     transition: .3s;
+}
+
+@font-face {
+  font-family: 'myfont'; 
+  src: url(./fonts/Montserrat-Regular.ttf) format('truetype');
 }
 
 @media (max-width: 900px) {

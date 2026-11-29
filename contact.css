@@ -16,7 +16,7 @@
 body {
     background: var(--paper);
     color: var(--ink);
-    font-family: "DM Sans", "Helvetica Neue", Arial, sans-serif;
+    font-family: myfont3;
     line-height: 1.2;
 }
 
@@ -734,6 +734,11 @@ nav a.active {
     height: 3px;
     background: var(--ink);
     transition: .3s;
+}
+
+@font-face {
+  font-family: 'myfont3'; 
+  src: url('./fonts/robotomono-variablefont_wght.ttf') format('truetype');
 }
 
 @media (max-width: 900px) {
